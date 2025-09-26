@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Velora - Kripik Pisang Lumer</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+    }
+    .btn-custom {
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+    .btn-custom:hover {
+      transform: scale(1.05) translateY(-3px);
+      box-shadow: 0px 6px 20px rgba(0,0,0,0.25);
+    }
+    .drip {
+      position: relative;
+      overflow: hidden;
+    }
+    .drip::after {
+      content: '';
+      position: absolute;
+      bottom: -12px;
+      left: 0;
+      width: 100%;
+      height: 20px;
+      background: inherit;
+      border-radius: 50% 50% 0 0;
+      animation: dripAnim 4s infinite ease-in-out;
+    }
+    @keyframes dripAnim {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(6px); }
+    }
+  </style>
+</head>
+<body class="bg-gradient-to-b from-yellow-100 to-yellow-50 text-gray-900">
+
+  <!-- Header -->
+  <header class="fixed top-0 left-0 w-full bg-gradient-to-r from-yellow-400 via-yellow-300 to-yellow-200 shadow-lg z-50">
+    <div class="max-w-6xl mx-auto p-5 flex justify-between items-center">
+      
+      <!-- Logo -->
+      <a href="#" class="flex items-center gap-2 text-2xl font-bold text-yellow-900">
+        <img src="LogoVelora.png" alt="Logo Velora" class="w-10 h-10 drop-shadow-md">
+        <span class="tracking-wide">Velora</span>
+      </a>
+
+      <!-- Menu (Desktop) -->
+      <nav class="hidden md:flex space-x-6 font-medium text-yellow-900">
+        <a href="#tentang" class="hover:text-yellow-700">Tentang</a>
+        <a href="#varian" class="hover:text-yellow-700">Varian Rasa</a>
+        <a href="#harga" class="hover:text-yellow-700">Harga</a>
+        <a href="#galeri" class="hover:text-yellow-700">Galeri</a>
+        <a href="#kontak" class="hover:text-yellow-700">Kontak</a>
+      </nav>
+
+      <!-- Hamburger (Mobile) -->
+      <button id="menu-btn" class="md:hidden text-yellow-900 text-3xl focus:outline-none">
+        ☰
+      </button>
+    </div>
+
+    <!-- Dropdown Mobile -->
+    <div id="mobile-menu" class="hidden flex-col bg-yellow-200 md:hidden text-yellow-900 font-medium space-y-3 p-4">
+      <a href="#tentang" class="hover:text-yellow-700">Tentang</a>
+      <a href="#varian" class="hover:text-yellow-700">Varian Rasa</a>
+      <a href="#harga" class="hover:text-yellow-700">Harga</a>
+      <a href="#galeri" class="hover:text-yellow-700">Galeri</a>
+      <a href="#kontak" class="hover:text-yellow-700">Kontak</a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="bg-gradient-to-b from-yellow-300 to-yellow-100 text-center py-24 px-4 drip" data-aos="fade-up">
+    <h2 class="text-5xl font-extrabold text-yellow-900 mb-6">Kripik Pisang Lumer</h2>
+    <p class="text-lg text-yellow-800 mb-6">Camilan manis, renyah, dan lumer di mulut. Cocok untuk semua suasana!</p>
+    <img src="LogoVelora.png" alt="Velora" class="mx-auto rounded-2xl shadow-xl max-w-[200px] mb-6 hover:scale-105 transition">
+    <a href="#harga" class="bg-yellow-500 hover:bg-yellow-600 text-yellow-900 px-8 py-4 rounded-xl font-semibold btn-custom">Pesan Sekarang</a>
+  </section>
+
+  <!-- Tentang -->
+  <section id="tentang" class="max-w-6xl mx-auto py-16 px-6 grid md:grid-cols-2 gap-8 items-center">
+    <div data-aos="fade-right">
+      <h3 class="text-3xl font-bold mb-4 text-yellow-800">Tentang Velora</h3>
+      <p class="text-gray-800 leading-relaxed mb-4">
+        Velora adalah camilan keripik pisang manis yang dibalur dengan toping lumer premium. Dibuat dari pisang pilihan,
+        diproses secara higienis, dan dikemas cantik untuk menjaga kualitas rasa. 
+        Cocok dinikmati kapan saja, di mana saja.
+      </p>
+      <p class="text-yellow-700 italic">"Sekali coba, langsung jatuh cinta!"</p>
+    </div>
+    <img src="Pispop2.jpg" alt="Pispop" class="rounded-xl shadow-lg transform hover:scale-105 transition duration-300" data-aos="fade-left">
+  </section>
+
+  <!-- Varian Rasa -->
+  <section id="varian" class="py-16 bg-gradient-to-b from-white to-yellow-100">
+    <div class="max-w-6xl mx-auto px-6 text-center">
+      <h3 class="text-3xl font-bold mb-10 text-yellow-900" data-aos="fade-up">Varian Rasa Pispop</h3>
+      <div class="grid md:grid-cols-3 gap-8">
+        <!-- Coklat -->
+        <div class="p-6 rounded-2xl shadow-lg bg-gradient-to-b from-[#4e342e] to-[#3e2723] text-white drip" data-aos="fade-up">
+          <h4 class="text-2xl font-bold mb-3">Coklat</h4>
+          <p class="mb-3">Rasa klasik manis legit yang bikin nagih.</p>
+          <span class="italic">Rich & Creamy</span>
+        </div>
+        <!-- Matcha -->
+        <div class="p-6 rounded-2xl shadow-lg bg-gradient-to-b from-[#4caf50] to-[#2e7d32] text-white drip" data-aos="fade-up" data-aos-delay="150">
+          <h4 class="text-2xl font-bold mb-3">Matcha</h4>
+          <p class="mb-3">Aroma teh hijau yang khas dan segar.</p>
+          <span class="italic">Fresh & Unique</span>
+        </div>
+        <!-- Tiramisu -->
+        <div class="p-6 rounded-2xl shadow-lg bg-gradient-to-b from-[#795548] to-[#5d4037] text-white drip" data-aos="fade-up" data-aos-delay="300">
+          <h4 class="text-2xl font-bold mb-3">Tiramisu</h4>
+          <p class="mb-3">Perpaduan kopi, cream, dan coklat yang elegan.</p>
+          <span class="italic">Sweet & Bold</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Harga -->
+  <section id="harga" class="bg-yellow-200 py-16" data-aos="zoom-in">
+    <div class="max-w-4xl mx-auto text-center">
+      <h3 class="text-3xl font-bold mb-6 text-yellow-900">Harga</h3>
+      <div class="bg-white p-8 rounded-xl shadow-lg inline-block">
+        <p class="text-lg text-gray-700 mb-2">Velora 1 pcs (50gr)</p>
+        <p class="text-2xl font-bold text-yellow-800 mb-6">Rp 5.000</p>
+        <div class="flex gap-4 justify-center flex-wrap">
+          <a href="https://wa.me/6281574731461?text=Halo%20Aulia,%20saya%20mau%20pesan%20Pispop%20dong!" 
+             class="bg-green-500 hover:bg-green-600 text-white px-6 py-3 rounded-lg shadow btn-custom">
+            Order ke Aulia
+          </a>
+          <a href="https://wa.me/6289509613233?text=Halo%20Samuel,%20saya%20mau%20pesan%20Pispop%20dong!" 
+             class="bg-green-500 hover:bg-green-600 text-white px-6 py-3 rounded-lg shadow btn-custom">
+            Order ke Samuel
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Galeri -->
+  <section id="galeri" class="max-w-6xl mx-auto py-16 px-6">
+    <h3 class="text-3xl font-bold text-center mb-10 text-yellow-800" data-aos="fade-up">Galeri Pispop</h3>
+    <div class="grid md:grid-cols-2 gap-6 justify-center">
+      <img src="Pispop3.jpg" 
+           class="rounded-lg shadow-lg transform hover:scale-105 transition mx-auto" 
+           alt="Pispop" data-aos="fade-up">
+      <img src="Pispop2.jpg" 
+           class="rounded-lg shadow-lg transform hover:scale-105 transition mx-auto" 
+           alt="Pispop" data-aos="fade-up" data-aos-delay="150">
+    </div>
+  </section>
+
+  <!-- Kontak -->
+  <section id="kontak" class="bg-yellow-100 py-16 text-center" data-aos="fade-up">
+    <h3 class="text-3xl font-bold mb-4 text-yellow-800">Hubungi Kami</h3>
+    <p class="mb-4">Punya pertanyaan? Hubungi kami melalui WhatsApp:</p>
+    <p class="mb-2">📱 Aulia: <a href="https://wa.me/6281574731461" class="text-green-600 hover:underline">+62 815-7473-1461</a></p>
+    <p>📱 Samuel: <a href="https://wa.me/6289509613233" class="text-green-600 hover:underline">+62 895-0961-3233</a></p>
+  </section>
+
+  <!-- Script -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init({ once: true, duration: 900 });
+
+    // Toggle menu mobile
+    const btn = document.getElementById("menu-btn");
+    const menu = document.getElementById("mobile-menu");
+    btn.addEventListener("click", () => {
+      menu.classList.toggle("hidden");
+    });
+  </script>
+</body>
+</html>
